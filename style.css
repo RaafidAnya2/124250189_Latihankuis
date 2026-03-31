@@ -1,0 +1,231 @@
+/* navbar */
+.nav-link{
+    color: white;
+
+}
+.navbar-brand{
+    color: white;
+}
+.navbar{
+    background-color: rgb(192, 98, 44);
+}
+
+.homepage{
+   background-color: rgb(230, 224, 186);
+}
+
+/* index */
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+.judul {
+    padding: 40px;
+    text-align: center;
+}
+
+.judul, .isi, .section {
+    max-width: 1000px;
+    margin: auto;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: orange;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.isi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    background-color: #e6dccf;
+    border-radius: 10px;
+}
+
+.isi-text {
+    width: 45%;
+    text-align: left;
+}
+
+.isi-img img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.section {
+    margin-top: 20px;
+    padding: 40px;
+    background-color: #e6dccf;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h4 {
+    margin: 10px 0 5px;
+}
+
+.card p {
+    font-size: 12px;
+    color: gray;
+}
+
+/* form */
+.form-section {
+    background-color: #e6dccf;
+    padding: 50px 0;
+}
+
+.form-container {
+    width: 600px;
+    margin: auto;
+    background: #f5f0e6;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.form-container p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: gray;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.tambahan {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.tambahan label {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #fff;
+}
+
+.tambahan input {
+    display: none;
+}
+
+.tambahan input:checked + label {
+    background-color: #ffd27f;
+    border-color: orange;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #f5c76a;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* hasil */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5e6cc;
+}
+
+.form-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.form-container {
+    background-color: #fff;
+    padding: 30px;
+    width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #d97706;
+    margin-bottom: 10px;
+}
+
+.form-container h3 {
+    margin-top: 20px;
+    color: #333;
+}
+
+.form-container hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+.form-container p {
+    margin: 8px 0;
+    color: #444;
+}
+
+.form-container ul {
+    padding-left: 20px;
+}
+
+.form-container b {
+    color: #d97706;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #facc15;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.form-container button:hover {
+    background-color: #eab308;
+}
